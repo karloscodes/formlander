@@ -1,13 +1,13 @@
 module formlander
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/karloscodes/cartridge v1.9.1
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/crypto v0.59.0
-	golang.org/x/net v0.63.0
+	golang.org/x/crypto v0.60.0
+	golang.org/x/net v0.64.0
 	gorm.io/driver/sqlite v1.6.0
 	gorm.io/gorm v1.31.2
 )
